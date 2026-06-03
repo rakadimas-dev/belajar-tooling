@@ -1,0 +1,1 @@
+console.log("Halo Raka! Terminal dan Node.js kamu sudah aktif 100%!");
